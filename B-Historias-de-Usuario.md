@@ -1,3 +1,4 @@
+1. Yo como usuario contar con una interfaz que permita buscar palabras o frases en archivos de texto y muestre los resultados gráficamente para analizar documentos más rápidamente.
 1. Yo como usuario quiero agregar documentos y carpetas a la biblioteca para luego poder indexarlos.  
 2. Yo como usuario quiero eliminar los archivos de la biblioteca para descartarlos cuando ya no se necesitan.  
 3. Yo como usuario quiero actualizar los archivos para cuando tengan modificaciones.  
