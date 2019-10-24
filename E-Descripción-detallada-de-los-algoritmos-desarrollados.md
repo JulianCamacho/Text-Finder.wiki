@@ -16,8 +16,14 @@ Mediante otro algoritmo de ordenamiento, se ordena la lista (de números) tomand
 
 ### Algoritmo para agregar una palabra a un árbol binario
 
-Se empieza por la cabeza del árbol; si la palabra es mayor a la cabeza, se agrega en el subárbol derecho; si la palabra es menor a la cabeza, se agrega al subárbol izquierdo; si la cabeza es igual a la palabra, entonces ya está agregado; si la cabeza es nula, entonces se crea un nuevo nodo que contenga a la palabra que se quiera agregar. Este proceso se repite recursivamente cuando se va a agregar al subarbol izquierdo o derecho.
+Se empieza por la cabeza del árbol; si la palabra es mayor a la cabeza, se agrega en el subárbol derecho; si la palabra es menor a la cabeza, se agrega al subárbol izquierdo; si la cabeza es igual a la palabra, entonces ya está agregado; si la cabeza es nula, entonces se crea un nuevo nodo que contenga a la palabra que se quiera agregar. 
+Este proceso se repite recursivamente cuando se va a agregar al subarbol izquierdo o derecho.
 
 
+### Algorimo para buscar una palabra en un árbol binario
 
+Este algoritmo es muy similar al anterior:
+
+Se empieza por la cabeza del árbol; si la palabra es mayor a la cabeza, se busca en el subárbol derecho; si la palabra es menor a la cabeza, se busca en el subárbol izquierdo; si la cabeza es igual a la palabra, entonces ya se encontró el nodo donde esta se encuenta. Si la cabeza es nula, entonces no está la palabra en el árbol.
+Este proceso se repite recursivamente cuando se va a buscar en el subarbol izquierdo o derecho.
 
