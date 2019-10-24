@@ -2,4 +2,4 @@
 
 - No se logró destacar la palabra búscada en los documentos, al abrir estos.
 
-- Los anteriores fueron los únicos problemas no solucionados en la implementación del presente programa.
+- Los anteriores fueron los únicos problemas no solucionados en la implementación del presente programa. Estos se pueden encontrar también como bugs en la lista de issues.
