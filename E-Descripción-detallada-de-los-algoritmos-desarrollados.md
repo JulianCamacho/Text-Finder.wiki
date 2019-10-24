@@ -14,11 +14,9 @@ Se recorre la lista de izquierda a derecha y se hace swap si algún elemento izq
 Este algoritmo de ordenamiento se ejecuta de la siguiente manera: 
 Mediante otro algoritmo de ordenamiento, se ordena la lista (de números) tomando en cuenta solo el dígito menos significativo. Luego se vuele a ordenar tomando en cuenta el siguiente digito menos significativo, y así sucesivamente hasta lograr ordenar toda la lista.
 
-### Algoritmo de agregar palabra a árbol binario
+### Algoritmo para agregar una palabra a un árbol binario
 
 Se empieza por la cabeza del árbol; si la palabra es mayor a la cabeza, se agrega en el subárbol derecho; si la palabra es menor a la cabeza, se agrega al subárbol izquierdo; si la cabeza es igual a la palabra, entonces ya está agregado; si la cabeza es nula, entonces se crea un nuevo nodo que contenga a la palabra que se quiera agregar. Este proceso se repite recursivamente cuando se va a agregar al subarbol izquierdo o derecho.
-
-### Algoritmo de agregar palabra a árbol binario
 
 
 
